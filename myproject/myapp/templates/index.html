@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create New Account</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f0f0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+
+        .signup-container {
+            width: 300px;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .avatar {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            background-color: #007bff;
+            border: 4px solid #ccc;
+            margin: 0 auto 20px auto;
+            position: relative;
+        }
+
+        .avatar::before, .avatar::after {
+            content: '';
+            position: absolute;
+            left: 50%;
+            transform: translateX(-50%);
+            background-color: white;
+            border-radius: 50%;
+        }
+
+        .avatar::before {
+            width: 30px;
+            height: 30px;
+            top: 15px;
+        }
+
+        .avatar::after {
+            width: 50px;
+            height: 50px;
+            top: 40px;
+            border-bottom-left-radius: 0;
+            border-bottom-right-radius: 0;
+        }
+
+        .header {
+            display: flex;
+            align-items: center;
+            width: 100%;
+            color: #007bff;
+            font-size: 1.2rem;
+            margin-bottom: 20px;
+        }
+
+        .line {
+            flex: 1;
+            height: 1px;
+            background-color: #ccc;
+        }
+
+        .form-row {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 15px;
+        }
+
+        .form-input {
+            width: 48%;
+            padding: 10px;
+            border: 2px solid #ccc;
+            border-radius: 20px;
+            box-sizing: border-box;
+            color: #777;
+        }
+
+        .form-input.full-width {
+            width: 100%;
+        }
+
+        .form-input::placeholder {
+            color: #aaa;
+        }
+
+        .checkbox-row {
+            display: flex;
+            align-items: center;
+            color: #007bff;
+            margin-bottom: 20px;
+        }
+
+        .checkbox-container {
+            display: flex;
+            align-items: center;
+            cursor: pointer;
+            width: 100%;
+        }
+
+        .checkmark {
+            width: 18px;
+            height: 18px;
+            border: 2px solid #ccc;
+            border-radius: 4px;
+            margin-right: 10px;
+            position: relative;
+        }
+
+        .checkbox-container input {
+            display: none;
+        }
+
+        .checkbox-container input:checked + .checkmark {
+            border-color: #007bff;
+        }
+
+        .signup-button {
+            background-color: #007bff;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 20px;
+            width: 100%;
+            cursor: pointer;
+            font-size: 1.2rem;
+        }
+    </style>
+</head>
+<body>
+    <div class="signup-container">
+        <div class="avatar"></div>
+        <div class="header">
+            <div class="line"></div>
+            <span>CREATE NEW ACCOUNT</span>
+            <div class="line"></div>
+        </div>
+        <div class="form-row">
+            <input type="text" class="form-input" placeholder="Name">
+            <input type="text" class="form-input" placeholder="Surname">
+        </div>
+        <div class="form-row">
+            <input type="text" class="form-input" placeholder="Country">
+            <input type="text" class="form-input" placeholder="City">
+        </div>
+        <div class="form-row">
+            <input type="text" class="form-input full-width" placeholder="Email">
+        </div>
+        <div class="form-row">
+            <input type="text" class="form-input full-width" placeholder="Login">
+        </div>
+        <div class="form-row">
+            <input type="password" class="form-input full-width" placeholder="Password">
+        </div>
+        <div class="checkbox-row">
+            <label class="checkbox-container">
+                <input type="checkbox">
+                <span class="checkmark"></span>
+                <span>I agree to the Terms of Service and Privacy Policy.</span>
+            </label>
+        </div>
+        <button class="signup-button">SIGN UP</button>
+    </div>
+</body>
+</html>
